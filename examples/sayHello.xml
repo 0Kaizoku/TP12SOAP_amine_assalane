@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+               xmlns:hel="http://example.com/hello">
+    <soap:Header/>
+    <soap:Body>
+        <hel:sayHello>
+            <name>Etudiant</name>
+        </hel:sayHello>
+    </soap:Body>
+</soap:Envelope>
