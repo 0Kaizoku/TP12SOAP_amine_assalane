@@ -156,14 +156,6 @@ $env:SOAP_PASSWORD = "mon-secret-de-test"
 
 Ne pas utiliser les identifiants de démonstration en production. La configuration WS-Security est programmatique ; aucune assertion WS-SecurityPolicy n'est ajoutée au WSDL.
 
-## 7. Captures à réaliser pour le rendu du TP
-
-1. Arborescence du projet et `pom.xml` dans l'IDE.
-2. Serveur démarré et WSDL public affiché dans le navigateur.
-3. Client public et client sécurisé affichant leurs résultats.
-4. Rejet d'une requête sans jeton ou avec un mot de passe erroné.
-5. Résultats de `mvn clean package` avec le bilan JUnit.
-
 ## Références
 
 - Apache CXF 4.1.4 : https://cxf.apache.org/cxf-414-release-notes.html
